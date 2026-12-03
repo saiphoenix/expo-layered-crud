@@ -52,6 +52,8 @@ automatically, so you rarely need `useMemo` / `useCallback`.
 validates inputs, converts `"12.5"` text into the number `12.5`, and produces the
 `ProductFormValues` type sent to the API.
 
+New to forms? Read **[REACT-HOOK-FORM-FOR-BEGINNERS.md](REACT-HOOK-FORM-FOR-BEGINNERS.md)** for a step-by-step guide with practice exercises.
+
 ## Tooling
 
 | Tool                                                              | Command                                  | Config                     |

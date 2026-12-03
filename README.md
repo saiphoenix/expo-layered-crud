@@ -309,6 +309,8 @@ For details, and for how to re-brand the app, see **[docs/THEMING.md](docs/THEMI
 | [docs/LEARNING-PLAN.md](docs/LEARNING-PLAN.md) ([PDF](docs/LEARNING-PLAN.pdf))                             | You're learning: 4 weeks, 4 tasks a week, self-paced   |
 | [docs/THEMING.md](docs/THEMING.md)                                                                         | You're styling something or adding UI components       |
 | [docs/LIBRARIES.md](docs/LIBRARIES.md)                                                                     | You wonder why a library is here and how it's used     |
+| [docs/EXPO-ROUTER-FOR-BEGINNERS.md](docs/EXPO-ROUTER-FOR-BEGINNERS.md)                                     | You're new to screens, layouts and navigation          |
+| [docs/REACT-HOOK-FORM-FOR-BEGINNERS.md](docs/REACT-HOOK-FORM-FOR-BEGINNERS.md)                             | You're building a form (react-hook-form + Zod)         |
 | [docs/CONVENTIONS.md](docs/CONVENTIONS.md)                                                                 | You're about to open your first pull request           |
 
 ---
